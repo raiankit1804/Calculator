@@ -21,4 +21,4 @@ Open `index.html` in any browser.
 - `main.js`: calculator logic
 
 ---
-Made by [Ankit Rai](https://github.com/raiankit1804)
+Made by [Ankit Rai](https://github.com/raiankit1804) · [raiankit9621@gmail.com](mailto:raiankit9621@gmail.com)
